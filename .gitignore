@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ansible/
+.venv/
+build/
+dist/
+.env
+*.key
+*.pem
+mqtt_password.txt
