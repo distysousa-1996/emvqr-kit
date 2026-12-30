@@ -19,6 +19,10 @@ classifiers = [
   "Typing :: Typed",
 ]
 
+[project.urls]
+Repository = "https://github.com/distysousa-1996/emvqr-kit"
+Issues = "https://github.com/distysousa-1996/emvqr-kit/issues"
+
 [project.scripts]
 emvqr = "emvqr.cli:main"
 
